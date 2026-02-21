@@ -20,7 +20,7 @@ const buttonVariants = cva(
         ghost:
           "hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50",
         link: "text-primary underline-offset-4 hover:underline",
-
+        footerBtn: "px-8 py-3.5 rounded-full bg-gradient-to-r from-blue-500 via-cyan-500 to-purple-500 text-white font-bold text-sm hover:shadow-2xl hover:shadow-blue-500/40 hover:scale-105 transition-all duration-300", // custom
         primary:
           "backdrop-blur-lg bg-gradient-to-r from-blue-500 to-purple-600 text-white border-transparent hover:shadow-2xl hover:shadow-blue-500/25 hover:transform hover:scale-105", // custom
         glass:
