@@ -7,10 +7,12 @@ import { useConvexQuery } from "@/hooks/use-convex-query";
 import { api } from "@/convex/_generated/api";
 import { NewProjectModal } from "./_components/new-project-modal";
 import { ProjectGrid } from "./_components/project-grid";
+import { useScrollY } from "@/hooks/use-parallax";
+import FloatingShapes from "@/components/floating-shapes";
 
 export default function DashboardPage() {
   const [showNewProjectModal, setShowNewProjectModal] = useState(false);
-
+  const scrollY = useScrollY();
   // Get user's projects
   const { data: projects, isLoading } = useConvexQuery(
     api.projects.getUserProjects
@@ -18,6 +20,7 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen pt-32 pb-16">
+      <FloatingShapes scrollY={scrollY} />
       <div className="container mx-auto px-6">
         {/* Dashboard Header */}
         <div className="flex items-center justify-between mb-8">

@@ -55,7 +55,7 @@ const PricingSection = ({ setHovered }) => {
                 appearance: {
                   elements: {
                     drawerRoot: {
-                      zIndex: 999999999,
+                      zIndex: 200000,
                     },
                   },
                 },
